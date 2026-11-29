@@ -13,7 +13,7 @@ base64 = "0.22"
 futures = "0.3"
 lettre = { version = "0.11", default-features = false, features = ["builder", "smtp-transport", "tokio1-native-tls"] }
 mail-auth = { version = "0.13.3", default-features = false, features = ["dns-hickory", "rust-crypto"] }
-mail-parser = { version = "0.11", features = ["full_encoding"] }
+mail-parser = { version = "1.0", features = ["full_encoding"] }
 mime_guess = "2.0.5"
 reqwest = { version = "0.13.5", default-features = false, features = ["json", "native-tls"] }
 serde = { version = "1", features = ["derive"] }
