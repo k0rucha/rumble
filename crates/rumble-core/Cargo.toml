@@ -25,7 +25,7 @@ uuid = { version = "1", features = ["v4"] }
 
 # OS の資格情報ストア。Android には対応するバックエンドが無いので使わない
 [target.'cfg(not(target_os = "android"))'.dependencies]
-keyring = { version = "3", features = ["apple-native", "windows-native", "sync-secret-service"] }
+keyring = { version = "4", features = ["apple-native", "windows-native", "sync-secret-service"] }
 
 # Android には OS 標準の TLS ライブラリが無いため、OpenSSL を同梱してビルドする
 [target.'cfg(target_os = "android")'.dependencies]
